@@ -1,0 +1,11 @@
+{
+  "name": "divan",
+  "displayName": "Divan",
+  "version": "0.1.0",
+  "description": "Claude Code için divan usulü çalışan ajan ekibi: patron (ana oturum) işi sınıflandırır ve iş emri yazar; uzmanlar (Sonnet) düşünür, uygulayıcılar (Haiku) uygular.",
+  "author": { "name": "Ali Eren Akgül", "url": "https://github.com/erenakgul02" },
+  "homepage": "https://github.com/erenakgul02/divan",
+  "repository": "https://github.com/erenakgul02/divan",
+  "license": "MIT",
+  "keywords": ["agents", "subagents", "team", "orchestration", "design", "security", "turkish"]
+}

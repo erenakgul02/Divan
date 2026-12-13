@@ -1,0 +1,12 @@
+{
+  "name": "erenakgul02",
+  "description": "Ali Eren Akgül'ün Claude Code eklentileri",
+  "owner": { "name": "Ali Eren Akgül", "url": "https://github.com/erenakgul02" },
+  "plugins": [
+    {
+      "name": "divan",
+      "source": "./plugins/divan",
+      "description": "Patron, 6 uzman ve 7 uygulayıcıdan oluşan ajan ekibi; iş emri sistemi, özgün tasarım kuralları ve güvenlik hook'ları"
+    }
+  ]
+}
